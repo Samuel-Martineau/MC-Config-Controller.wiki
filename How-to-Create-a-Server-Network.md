@@ -22,4 +22,6 @@
 1. Go into your server forder where you put the config controller *(See [How to Install](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install))*
 
 
-[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install) [**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server)
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install)
+<div align="right"><a href="https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server">Next Step ></a></div>
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server)
