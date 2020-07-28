@@ -5,3 +5,5 @@
 3. Unzip it (using your favorite tool)
 4. Move it in the folder where you want your server to be
 5. 🎉🥳🎉 **You're done!** 🎉🥳🎉
+
+[**Next Step >**]()
