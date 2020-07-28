@@ -6,12 +6,12 @@
 3. This should generate a folder structure like this:
 ```
 .
-├── cache
-├── config
-│   ├── servers
-│   ├── templates
+├── cache/
+├── config/
+│   ├── servers/
+│   ├── templates/
 │   └── variables.json
 ├── config-controller
-└── servers
+└── servers/
 ```
 4. You can now start configuring servers and templates!
