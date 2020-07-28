@@ -1,7 +1,7 @@
 ## Linux & MacOS
 
 1. Go into your server forder where you put the config controller *(See [How to Install](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install))*
-2. Run the config controller with `--path` or `-p` argument set to `.`, the `--verbose` or `-v` flag to enable verbose mode and `--install` or `-i`. This should look this:
+2. Run the config controller with `--path` or `-p` argument set to `.`, the `--verbose` or `-v` flag to enable verbose mode and `--install` or `-i`. This should look something like this:
 ```
 ./config-controller -p . -v -i
 ```
