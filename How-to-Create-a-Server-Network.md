@@ -23,5 +23,5 @@
 
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install)
-<div align="right"><a href="https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server">Next Step ></a></div>
+
 [**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server)
