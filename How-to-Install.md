@@ -6,6 +6,4 @@
 4. Move it in the folder where you want your server to be
 5. 🎉🥳🎉 **You're done!** 🎉🥳🎉
 
-<div align="right">
-<a href="https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Create-a-Server-Network"><b>Next Step ></b></a>
-</div>
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Create-a-Server-Network)
