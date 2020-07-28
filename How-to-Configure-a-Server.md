@@ -1,4 +1,3 @@
-# How to Configure a Server
 1. Go to the `servers` folder in the `config` server
 2. Create a folder which name is the `ID` of the server you want to create. It **must not** contain *capital letters*, *special characters* or *white spaces*
 3. Go into that folder
