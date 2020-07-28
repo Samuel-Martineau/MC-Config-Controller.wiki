@@ -19,7 +19,7 @@
 4. You can now start configuring servers and templates!
 
 ## Windows
-1. Go into your server forder where you put the config controller *(See [How to Install](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install))*
+1. Go into your server forder where you put the `config-controller` file *(See [How to Install](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install))*
 
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install)
