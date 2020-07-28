@@ -1,5 +1,3 @@
-# Installing the config-controller
-
 The **config-controller** can be installed on *Windows*, *MacOS* et *Linux*.
 
 1. Go to the [latest release page](https://github.com/Samuel-Martineau/MC-Config-Controller/releases/latest)
