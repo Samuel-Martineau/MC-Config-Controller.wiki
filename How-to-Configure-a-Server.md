@@ -11,3 +11,7 @@
   "extends": []
 }
 ```
+
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install)
+&emsp; &emsp;
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server)
