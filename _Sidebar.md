@@ -1,3 +1,5 @@
+**[Wiki](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/)**
+
 ### Getting Started
 
 1. [How to Install](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install)
