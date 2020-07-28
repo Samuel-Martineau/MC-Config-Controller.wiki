@@ -9,3 +9,6 @@
 5. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
 
 ### Advanced
+
+### Other
+1. [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
