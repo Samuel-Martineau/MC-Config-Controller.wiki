@@ -1,4 +1,4 @@
-### Wiki
+### [Wiki](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/)
 
 ### Getting Started
 
