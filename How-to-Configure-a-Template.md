@@ -1,5 +1,3 @@
-# How to Configure a Template
-
 1. Go to the `templates` folder in the `config` server
 2. Create a folder which name is the `ID` of the template you want to create. It **must not** contain *capital letters*, *special characters* or *white spaces*
 3. Go into that folder
@@ -11,3 +9,6 @@
   "extends": []
 }
 ```
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Server)
+&emsp; &emsp;
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
