@@ -2,8 +2,8 @@
 
 ### Getting Started
 1. [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation)
-2. [Create the Server Network](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network)
-3. [Configure the Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
+2. [Create a Server Network](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network)
+3. [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
 4. [Finalizing Configuration](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Finalizing-configuration)
 5. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
 
