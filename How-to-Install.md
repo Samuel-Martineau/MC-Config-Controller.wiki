@@ -1,4 +1,4 @@
-The **config-controller** can be installed on *Windows*, *MacOS* et *Linux*.
+**MC-Config-Controller** can be installed on *Windows*, *MacOS* et *Linux*.
 
 1. Go to the [latest release page](https://github.com/Samuel-Martineau/MC-Config-Controller/releases/latest)
 2. Download the archive depending on your platform (either `windows.zip`, `macos.zip` or `linux.zip`)
