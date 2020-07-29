@@ -5,13 +5,13 @@
 2. [Create a Server Network Structure](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
 3. [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
 4. [Downloading .jar files](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
-5. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+5. [Running Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
+6. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
 
 ### Advanced
 1. [Arguments](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments)
-2. [Running Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
-3. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
-4. **Options**
+2. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
+3. **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
     - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
     - [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles)
