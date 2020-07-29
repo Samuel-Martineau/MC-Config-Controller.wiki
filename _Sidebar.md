@@ -11,7 +11,7 @@
 1. [Templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Template)
 2. **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-|-variables)
-    - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-|-extends)
+    - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
     - [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-|-keepFiles)
 
 ### Other
