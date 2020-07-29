@@ -11,5 +11,3 @@
 }
 ```
 6. You can now use this template in the [`extends`](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends) property in the `config.json` file of your server
-
-> The `config.json` file uses the [Liquid template engine](https://shopify.github.io/liquid/).
