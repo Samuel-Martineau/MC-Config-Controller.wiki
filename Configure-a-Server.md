@@ -17,4 +17,4 @@
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Create-a-Server-Network)
 &emsp; &emsp;
-[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Template)
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Finalizing-configuration)
