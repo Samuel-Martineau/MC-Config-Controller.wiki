@@ -1,6 +1,6 @@
 ## Paper & Waterfall
 
-1. There should be a `server.jar` file in the server's "real" folder
+1. There should be a `server.jar` file in the folder `servers` folder
 2. Run that file with this command (Note that you need to have java installed):
 ```bash
 java -Xmx1024M -Xms1024M -jar server.jar nogui
