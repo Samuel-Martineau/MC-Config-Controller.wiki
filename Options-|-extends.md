@@ -1,10 +1,9 @@
 > You this add inheritance in your server network. You can extend [templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Template) or/and [servers](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) from templates and servers.
 
-1. Go to the `servers` folder in the `config` folder
-2. Choose the server want to create variables for *(if you have not setup any server, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server))*
-3. Go in its `config.json` file
-4. Add the `extends` field
-5. You can now extend the servers/templates needed
+
+1. Go to the `config.json` file of your server/template (if you have not setup any server or any template, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))
+2. Add the `extends` field
+3. You can now extend the servers/templates needed
 
 It should look something like this:
 ```
