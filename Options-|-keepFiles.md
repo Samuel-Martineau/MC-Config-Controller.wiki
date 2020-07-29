@@ -8,6 +8,6 @@ It should look something like this:
 ```
 {
   ...
-  "keepFiles": []
+  "keepFiles": ["/path/to/file"]
 }
 ```
