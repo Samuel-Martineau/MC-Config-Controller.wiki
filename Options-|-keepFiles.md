@@ -2,7 +2,7 @@
 
 1. Go to the `config.json` file of your server/template *(if you have not setup any server or any template, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))*
 2. Add the `keepFiles` field
-3. You can now list the files you want keep for that server/template only in a Array format
+3. You can now list the paths of the files you want keep for that server/template only in a Array format
 
 It should look something like this:
 ```
