@@ -16,7 +16,6 @@
 ├── config-controller
 └── servers/
 ```
-4. You can now start configuring servers and templates!
 
 ## Windows
 1. Go into your server forder where you put the `config-controller.exe` file *(if you have not installed the `config-controller.exe` file, see [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation))*
@@ -35,8 +34,6 @@ config-controller.exe -p . -v
 ├── config-controller
 └── servers/
 ```
-4. You can now start configuring servers and templates!
-
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation)
 &emsp; &emsp;
