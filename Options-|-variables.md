@@ -22,7 +22,7 @@ It should look something like this:
 
 
 It should look something like this:
-```
+```json
 {
   "variableName": value
 }
