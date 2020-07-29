@@ -11,7 +11,7 @@ It should look something like this:
 {
   ...
   "variables": {
-    "variableName": value
+    "variableName": "value"
   }
 }
 ```
