@@ -10,6 +10,7 @@
 ### Advanced
 1. [Variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Variables)
 2. [Templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Template)
+3. [Extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Extends)
 
 ### Other
 1. [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
