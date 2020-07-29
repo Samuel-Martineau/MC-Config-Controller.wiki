@@ -6,7 +6,8 @@
 ```json
 {
   "name": "NAME",
-  "extends": []
+  "extends": [],
+  "keepFiles": []
 }
 ```
 6. You can now use this template in the [`extends`](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends) property in the `config.json` file of your server
