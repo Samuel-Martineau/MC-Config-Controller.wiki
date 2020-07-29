@@ -6,5 +6,3 @@ The config controller can be installed on *Windows*, *MacOS* et *Linux*.
 4. Move it in the folder where you want create your server network
 
 [**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
-
-[**See Example Server**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
