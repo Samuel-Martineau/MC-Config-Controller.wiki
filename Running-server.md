@@ -22,7 +22,9 @@ java -Xmx1024M -Xms1024M -jar forge-installer.jar nogui
 
 ## With template
 
-
+<br />
+<div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
+<br />
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
 &emsp; &emsp;
