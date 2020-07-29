@@ -1,4 +1,4 @@
-You can see an example server [here](https://github.com/Samuel-Martineau/MC-Config-Controller/tree/master/example-server). Here is a tree of all the required files.
+You can see an example server [here](https://github.com/Samuel-Martineau/MC-Config-Controller/tree/master/example-server). Here is a tree of the example server network:
 ```
 example-server
 ├── cache
