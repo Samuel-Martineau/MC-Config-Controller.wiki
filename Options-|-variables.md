@@ -18,7 +18,7 @@ It should look something like this:
 
 ## Global variables
 1. Create or go to the `variables.json` file under the `config` folder
-2. You can now add the variables you want available for all servers and use it in your configuration
+2. You can now add the variables you want available for all servers in a Map format and use it in your configuration
 
 
 It should look something like this:
