@@ -21,6 +21,7 @@ eula=false
 
 eula=true
 ```
+5. Rerun the server.jar file
 
 ## Forge
 
