@@ -15,11 +15,6 @@ config-controller.exe -p . -v -i
 ```
 3. This should install all the required `.jar` files and cache it/them to not download it/them again. You can now run the server!
 
-
-<br />
-<div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
-<br />
-
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
 &emsp; &emsp;
 [**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
