@@ -6,4 +6,4 @@
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
 &emsp; &emsp;
-[**See Example >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+[**See Example**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
