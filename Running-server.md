@@ -24,7 +24,7 @@ eula=true
 
 ## Forge
 
-1. Go in the `servers` folder (the one at the same level as the `config` folder) and look for the folder which name is the ID of your server *(if you have not downloaded the `.jar` files, see [Downloading .jar files](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files))*
+1. Go in the `servers` folder (the one at the same level as the `config` folder) and look for the folder which name is the ID of your server
 2. You will see the following files:
     - `forge-installer.jar` : To install the Forge configuration files
     - `mods/sponge-#.##.#-####-#.#.#-######.jar` : To the Forge server with the server network
