@@ -7,7 +7,7 @@
 3. You can now add the variables you want available for that server/template only in a Map format and use it in your configuration
 
 It should look something like this:
-```
+```json
 {
   ...
   "variables": {
