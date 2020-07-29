@@ -6,7 +6,6 @@
 3. [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
 4. [Downloading .jar files](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
 5. [Running Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
-6. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
 
 ### Advanced
 1. [Arguments](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments)
@@ -18,3 +17,4 @@
 
 ### Other
 1. [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
+2. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
