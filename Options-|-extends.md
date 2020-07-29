@@ -9,6 +9,6 @@ It should look something like this:
 ```
 {
   ...
-  "extends": ["Base Server"]
+  "extends": ["Server Name"]
 }
 ```
