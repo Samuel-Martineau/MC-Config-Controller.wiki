@@ -1,1 +1,2 @@
 Confused? See [**Example Server**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server) or [**FAQ**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
+Something is still not clear? [Create an issue](https://github.com/Samuel-Martineau/MC-Config-Controller/issues/new/choose)!
