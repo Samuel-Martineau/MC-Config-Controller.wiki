@@ -22,4 +22,4 @@ config-controller.exe -p . -v -i
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
 &emsp; &emsp;
-[**See example >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Finalizing-configuration)
