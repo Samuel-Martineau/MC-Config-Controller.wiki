@@ -1,0 +1,1 @@
+[**See Example Server**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
