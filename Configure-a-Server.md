@@ -14,6 +14,7 @@
   "extends": []
 }
 ```
+> The config.json uses the [Liquid template engine](https://shopify.github.io/liquid/).
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
 &emsp; &emsp;
