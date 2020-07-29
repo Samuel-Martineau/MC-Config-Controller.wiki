@@ -1,4 +1,4 @@
-You can see an example server [here](https://github.com/Samuel-Martineau/MC-Config-Controller/tree/master/example-server). It only contains the configuration, so execute the `config-controller` file to finish the generation.
+You can see an example server [here](https://github.com/Samuel-Martineau/MC-Config-Controller/tree/master/example-server). Here is a tree of all the required files.
 ```
 example-server
 ├── cache
