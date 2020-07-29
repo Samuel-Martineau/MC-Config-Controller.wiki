@@ -1,6 +1,6 @@
 ## Linux & MacOS
 
-1. Go into your server forder where you put the `config-controller` file *(if you have not installed the `config-controller` file, see [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation))*
+1. Go into your server forder where you put the `config-controller` file
 2. Run the `config-controller` file with `--path` or `-p` argument set to `.` and the `--verbose` or `-v` flag to enable verbose mode in *terminal*. This should look something like this:
 ```bash
 ./config-controller -p . -v
@@ -18,7 +18,7 @@
 ```
 
 ## Windows
-1. Go into your server forder where you put the `config-controller.exe` file *(if you have not installed the `config-controller.exe` file, see [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation))*
+1. Go into your server forder where you put the `config-controller.exe` file
 2. Run the `config-controller.exe` file with `--path` or `-p` argument set to `.` and the `--verbose` or `-v` flag to enable verbose mode in *powershell*. This should look something like this:
 ```powershell
 config-controller.exe -p . -v
