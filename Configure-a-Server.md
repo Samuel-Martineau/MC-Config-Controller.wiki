@@ -12,7 +12,8 @@
   "type": "TYPE",
   "version": "VERSION",
   "extends": [],
-  "keepFiles": []
+  "keepFiles": [],
+  "variables": {}
 }
 ```
 
