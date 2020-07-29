@@ -13,6 +13,8 @@ java -Xmx1024M -Xms1024M -jar server.jar nogui
 ...
 ```
 4. You need to go to the `eula.txt` file and accept it:
+
+```
 eula=false
 
 # to
