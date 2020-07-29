@@ -30,3 +30,5 @@ It should look something like this:
 
 1. Go to the `servers` folder in the `config` folder
 2. Choose the server want to create variables for *(if you have not setup any server, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server))*
+
+## Use variables
