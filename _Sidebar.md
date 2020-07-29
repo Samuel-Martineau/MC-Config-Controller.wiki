@@ -1,6 +1,7 @@
 ### [Home](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/)
 
 ### Quick Start
+(Please follow the steps)
 1. [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation)
 2. [Create a Server Network Structure](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
 3. [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
