@@ -1,3 +1,5 @@
+> If at any point during the Quick Start you are confused, you can refer to the [**Example Server**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+
 ## Linux & MacOS
 
 1. Go into your server forder where you put the `config-controller` file
