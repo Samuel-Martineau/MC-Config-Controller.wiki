@@ -1,6 +1,6 @@
 ## Linux & MacOS
 
-1. Go into your server forder where you put the `config-controller` file *(if you have not installed the `config-controller` file, see [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation))*
+1. Go into your server forder where you put the `config-controller` file *(make sure you have done the [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation) and [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) steps)*
 2. Run the `config-controller` file with `--path` or `-p` argument set to `.`, the `--verbose` or `-v` flag to enable verbose mode and the `install` or `-i` flag to install the actual servers in a *terminal*. This should look something like this:
 ```bash
 ./config-controller -p . -v -i
