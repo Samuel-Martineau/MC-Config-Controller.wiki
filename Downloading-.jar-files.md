@@ -1,4 +1,4 @@
-> Make sure you have done the [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation) and the [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) steps
+> Make sure you have done the [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation), [Create a Server Network Structure](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure) and the [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) steps
 
 ## Linux & MacOS
 
