@@ -8,7 +8,7 @@
 5. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
 
 ### Advanced
-1. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Configure-a-Template)
+1. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
 2. **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
     - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
