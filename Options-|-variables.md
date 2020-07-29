@@ -1,3 +1,5 @@
+> You can add variables which can be accessible in the configuration of your server or template.
+
 ## Server/Template variables
 
 1. Go to the `config.json` file of your server/template (if you have not setup any server or any template, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))
