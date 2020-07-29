@@ -16,3 +16,5 @@
 
 ### Other
 1. [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
+
+<br />
