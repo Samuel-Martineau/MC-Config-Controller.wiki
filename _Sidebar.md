@@ -8,13 +8,13 @@
 5. [Running Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
 
 ### Advanced
-1. [Arguments](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments)
-2. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
-3. **Options**
+- [Arguments](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments)
+- [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
+- **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
     - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
     - [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles)
 
 ### Other
-1. [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
-2. [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+- [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
+- [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
