@@ -4,6 +4,6 @@
 
 ## Forge
 
-[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
 &emsp; &emsp;
 [**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
