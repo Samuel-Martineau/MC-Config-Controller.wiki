@@ -17,5 +17,5 @@ config-controller.exe -p . -v
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation)
-
+&emsp; &emsp;
 [**See example**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
