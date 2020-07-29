@@ -41,4 +41,4 @@ The configuration files use the [Liquid template engine](https://shopify.github.
 | Servers variables | servers[index].variables.variableName |                      Variables of all the servers |
 | Global variables  | global.variables.variableName         | Variables accessible to all servers and templates |
 
-Examples can be found in the
+Examples can be found in the [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
