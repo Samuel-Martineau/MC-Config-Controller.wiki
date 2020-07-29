@@ -9,8 +9,9 @@
 
 ### Advanced
 1. [Arguments](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments)
-2. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
-3. **Options**
+2. [Logic in Configuration Files](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Logic-in-Configuration-Files)
+3. [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
+4. **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
     - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
     - [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles)
