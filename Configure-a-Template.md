@@ -1,4 +1,4 @@
-1. Go to the `templates` folder in the `config` folder
+1. Go to the `serverNetworkFolder/config/templates` folder
 2. Create a folder which name is the ID of the template you want to create. It <ins>**must not**</ins> contain <ins>*capital letters*</ins>, <ins>*special characters*</ins> or <ins>*white spaces*</ins>
 3. Go into that folder
 4. Create a file named `config.json`
