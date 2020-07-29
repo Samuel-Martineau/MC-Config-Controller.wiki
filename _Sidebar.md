@@ -1,3 +1,5 @@
+<br />
+
 ### [Home](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/)
 
 ### Quick Start
@@ -16,4 +18,5 @@
 
 ### Other
 1. [FAQ](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/FAQ)
+
 <br />
