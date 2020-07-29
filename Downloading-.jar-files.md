@@ -1,5 +1,3 @@
-> Make sure you have done the [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation), the [Create a Server Network Structure](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure) and the [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) steps
-
 ## Linux & MacOS
 
 1. Go into your server forder where you put the `config-controller` file
