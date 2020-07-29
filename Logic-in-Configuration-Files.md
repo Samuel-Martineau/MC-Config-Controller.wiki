@@ -1,1 +1,1 @@
-> The `config.json` file uses the [Liquid template engine](https://shopify.github.io/liquid/).
+The configuration files use the [Liquid template engine](https://shopify.github.io/liquid/).
