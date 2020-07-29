@@ -31,4 +31,6 @@ It should look something like this:
 1. Go to the `servers` folder in the `config` folder
 2. Choose the server want to create variables for *(if you have not setup any server, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server))*
 
-## How to use variables
+## How to use variables in configuration files
+
+The configuration files use the [Liquid template engine](https://shopify.github.io/liquid/) to add the variables in. You can use its syntax in any configuration file you need to have dynamic values. 
