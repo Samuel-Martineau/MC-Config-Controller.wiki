@@ -9,3 +9,4 @@
   "extends": []
 }
 ```
+6. You can now use this template in the `extends` property in the `config.json` of your server
