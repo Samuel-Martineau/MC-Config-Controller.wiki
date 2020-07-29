@@ -12,7 +12,7 @@
 ```powershell
 config-controller.exe -p . -v
 ```
-3. This should generate all the required `.jar` files. You can now run the server!
+3. This should install all the required `.jar` files. You can now run the server!
 
 <br />
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
