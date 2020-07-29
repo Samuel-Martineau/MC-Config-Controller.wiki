@@ -5,14 +5,15 @@
 ```bash
 ./config-controller -p . -v
 ```
-3. This should install all the required `.jar` files. You can now run the server!
+3. This should install all the required `.jar` files and cache it/them to not download it/them again. You can now run the server!
+
 ## Windows
 1. Go into your server forder where you put the `config-controller.exe` file *(See [How to Install](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Install))*
 2. Run the `config-controller.exe` file with `--path` or `-p` argument set to `.`, the `--verbose` or `-v` flag to enable verbose mode and the `install` or `-i` flag to install the required `.jar` files. This should look something like this:
 ```powershell
 config-controller.exe -p . -v
 ```
-3. This should install all the required `.jar` files. You can now run the server!
+3. This should install all the required `.jar` files and cache it/them to not download it/them again. You can now run the server!
 
 <br />
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
