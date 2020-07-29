@@ -40,5 +40,3 @@ java -Xmx1024M -Xms1024M -jar forge-installer.jar nogui
 <br />
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
-&emsp; &emsp;
-[**See Example**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
