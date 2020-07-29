@@ -1,6 +1,6 @@
 ## Server variables
 1. Go to the `servers` folder in the `config` folder
-2. Choose the server want to create variables for *(if you have not setup any server, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server))*
+2. Choose the server want to create variables for *(if you have not setup any server, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))*
 3. Go in its `config.json` file
 4. Add the `variables` field
 5. You can now add the variables you want available for that server only and use it in your configuration
