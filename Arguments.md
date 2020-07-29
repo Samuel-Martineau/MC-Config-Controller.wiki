@@ -2,14 +2,14 @@
 
 ## Arguments
 
-| Argument   | Value                              | Meaning                                                                                                       |
-| :--------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| --path, -p | Path to server network main folder | Path where the `config-controller` or `config-controller.exe` file will generate the server network structure |
-
+| Argument   | Value                              | Meaning                                                                                                       | Optional |
+| :--------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------- | -------: |
+| --path, -p | Path to server network main folder | Path where the `config-controller` or `config-controller.exe` file will generate the server network structure |       ❌ |
 ## Flags
-| Flag          | Meaning                                                                             |
-| :------------ | ----------------------------------------------------------------------------------- |
-| --verbose, -v | Print out what the the `config-controller` or `config-controller.exe` file is doing |
-| --install, -i | Install required `.jar` file(s)                                                     |
+
+| Flag          | Meaning                                                                             | Optional |
+| :------------ | ----------------------------------------------------------------------------------- | -------: |
+| --verbose, -v | Print out what the the `config-controller` or `config-controller.exe` file is doing |       ✅ |
+| --install, -i | Install required `.jar` file(s)                                                     |       ✅ |
 
 
