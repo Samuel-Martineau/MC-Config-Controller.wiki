@@ -1,1 +1,1 @@
-[**See Example Server**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+Confused? [**See Example Server**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
