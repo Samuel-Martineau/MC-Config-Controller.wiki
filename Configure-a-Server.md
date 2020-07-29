@@ -11,7 +11,8 @@
   "name": "NAME",
   "type": "TYPE",
   "version": "VERSION",
-  "extends": []
+  "extends": [],
+  "keepFiles": []
 }
 ```
 > The `config.json` file uses the [Liquid template engine](https://shopify.github.io/liquid/).
