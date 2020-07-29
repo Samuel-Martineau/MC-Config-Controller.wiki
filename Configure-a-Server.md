@@ -15,6 +15,6 @@
 }
 ```
 
-[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/How-to-Create-a-Server-Network)
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
 &emsp; &emsp;
 [**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Finalizing-configuration)
