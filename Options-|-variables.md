@@ -1,4 +1,4 @@
-You can add variables which can be accessible in the configuration of your server or template.
+> You can add variables which can be accessible in the configuration of your server or template.
 
 ## Server/Template variables
 
