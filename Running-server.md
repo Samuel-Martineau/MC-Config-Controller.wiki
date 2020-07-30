@@ -20,7 +20,7 @@ eula=false
 
 eula=true
 ```
-5. Rerun the server.jar file
+5. Rerun the `server.jar` file
 6. Wait for it to generate its files and stop the server using `Ctrl + C`
 7. You can now transfer the files that do not change during the game to `<serverNetworkFolder>/config/servers/<serverID>`
 8. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
@@ -30,13 +30,35 @@ eula=true
 1. Go in `<serverNetworkFolder>/servers/<serverID>`
 2. You will see the following files:
     - `forge-installer.jar` : To install the Forge configuration files
-    - `mods/sponge-#.##.#-####-#.#.#-######.jar` : To the Forge server with the server network
+    - `mods/sponge-#.##.#-####-#.#.#-######.jar` : To connect the Forge server with the server network
 3. Run the `forge-installer.jar` file with this command (Note that you need to have java installed):
 ```bash
 java -Xmx1024M -Xms1024M -jar forge-installer.jar nogui --installServer
 ```
-7. You can now transfer the files that do not change during the game to `serverNetworkFolder/config/servers/serverID`
-8. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
+4. Wait for it to generate its files and run the `minecraft_server.jar` file with this command (Note that you need to have java installed and the file might be named differently):
+```bash
+java -Xmx1024M -Xms1024M -jar minecraft_server.jar nogui --installServer
+```
+5. This should generate a few files and you will see something like this in the console:
+```
+...
+[##:##:## INFO]: You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
+[##:##:## INFO]: Stopping server
+...
+```
+6. You need to go to the `eula.txt` file and accept it:
+```
+eula=false
+
+# to
+
+eula=true
+```
+7. Rerun the `minecraft_server.jar` file
+8. Wait for it to generate its files and stop the server using `Ctrl + C`
+9. You can now transfer the files that do not change during the game to `serverNetworkFolder/config/servers/serverID`
+10. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
+11. You can now 
 
 <br />
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
