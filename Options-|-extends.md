@@ -17,3 +17,5 @@ It should look something like this:
 As servers can extend templates and templates can extend other templates, a tree of `extends` is created. The below GIF shows how the tree is flatten.
 
 ![ExtendsTreeFlattener.gif](https://raw.githubusercontent.com/Samuel-Martineau/MC-Config-Controller/master/images/ExtendsTreeFlattener.gif)
+
+This is the order in which the `config-controller` or `config-controller.exe` file will proceed to generate the servers. This means that the last element will override the value that the elements before have put in.
