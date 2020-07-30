@@ -1,4 +1,4 @@
-> Each you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all files in `<serverNetworkFolder>/servers` except the required server `.jar` files will be deleted. Make sure there is nothing important in `<serverNetworkFolder>/servers`. If you have already configured files, we suggest doing a backup first.
+> Each you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all files/folders in `<serverNetworkFolder>/servers` except the required server `.jar` files will be deleted. Make sure there is nothing important in `<serverNetworkFolder>/servers`. If you have already configured files, we suggest doing a backup first.
 
 ## Paper & Waterfall
 
