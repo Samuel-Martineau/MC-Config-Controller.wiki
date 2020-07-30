@@ -19,6 +19,6 @@ As servers can extend templates and templates can extend other templates, a tree
 ![ExtendsTreeFlattener.gif](https://raw.githubusercontent.com/Samuel-Martineau/MC-Config-Controller/master/images/ExtendsTreeFlattener.gif)
 
 This is the order in which the `config-controller` or `config-controller.exe` file will proceed to generate the servers. **Important remarks:**
-- The elements that are more to the right in the `extends` option are more prioritized than the elements on the left
-- The child elements are less prioritized than their parent element
+- The elements that are more to the right in the `extends` option are prioritized over the elements on the left
+- The parent elements are prioritized over child elements
 - This means that the last element (which is the server configuration itself) will override the value of the elements that came before (which are templates)
