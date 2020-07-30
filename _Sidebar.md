@@ -10,6 +10,7 @@
 ### Advanced
 - [Arguments & Flags](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments-&-Flags)
 - [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
+- [Liquid templating engine in configuration](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Liquid-templating-engine-in-configuration)
 - **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
     - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
