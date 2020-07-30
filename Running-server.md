@@ -27,7 +27,7 @@ eula=true
 
 ## Forge
 
-1. Go in the `servers` folder (the one at the same level as the `config` folder) and look for the folder which name is the ID of your server
+1. Go in `<serverNetworkFolder>/servers/<serverID>`
 2. You will see the following files:
     - `forge-installer.jar` : To install the Forge configuration files
     - `mods/sponge-#.##.#-####-#.#.#-######.jar` : To the Forge server with the server network
