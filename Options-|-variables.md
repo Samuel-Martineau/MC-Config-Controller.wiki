@@ -1,4 +1,4 @@
-> You can add variables which can be accessible in the configuration of your server or template.
+> You can add variables which can be accessible in the configuration of your [server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template).
 
 ## Server/Template variables
 
