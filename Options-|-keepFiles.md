@@ -1,4 +1,4 @@
-> Each you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all the files/folders in your `servers` folder (not the one in the `config` folder) except the required `.jar` files will be deleted. This property is to specify all the other files that need to be kept.
+> Each time you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all the files/folders in your `servers` folder (not the one in the `config` folder) except the required `.jar` files will be deleted. This property is to specify all the other files that need to be kept.
 
 1. Go to the `config.json` file of your server/template *(if you have not setup any server or any template, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))*
 2. Add the `keepFiles` field
