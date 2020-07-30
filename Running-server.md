@@ -24,6 +24,17 @@ eula=true
 6. Wait for it to generate its files and stop the server using `Ctrl + C`
 7. You can now transfer the files that do not change during the game to `<serverNetworkFolder>/config/servers/<serverID>`
 8. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
+9. Take this moment to change the configuration as you need
+10. Regenerate the server files with this command:
+##### Linux & MacOS
+```bash
+./config-controller -p . -v
+```
+##### Windows
+```powershell
+config-controller.exe -p . -v
+```
+11. To start the server run the `server.jar` file again
 
 ## Forge
 
@@ -54,11 +65,12 @@ eula=false
 
 eula=true
 ```
-7. Rerun the `minecraft_server.jar` file
+7. Run the `minecraft_server.jar` file again
 8. Wait for it to generate its files and stop the server using `Ctrl + C`
-9. You can now transfer the files that do not change during the game to `serverNetworkFolder/config/servers/serverID`
-10. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
-11. You can now regenerate the server files with this command:
+9. Transfer the files that do not change during the game to `serverNetworkFolder/config/servers/serverID`
+10. Specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
+11. Take this moment to change the configuration as you need
+12. Regenerate the server files with this command:
 ##### Linux & MacOS
 ```bash
 ./config-controller -p . -v
@@ -67,7 +79,7 @@ eula=true
 ```powershell
 config-controller.exe -p . -v
 ```
-
+13. To start the server run the `minecraft_server.jar` file again
 
 <br />
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
