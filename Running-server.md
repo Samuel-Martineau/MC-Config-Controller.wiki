@@ -23,7 +23,7 @@ eula=true
 5. Run the `server.jar` file again
 6. Wait for it to generate its files and stop the server using `Ctrl + C`
 7. You can now transfer the files that do not change during the game to `<serverNetworkFolder>/config/servers/<serverID>` <ins>*OR*</ins> use [templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
-8. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
+8. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [`keepFiles`](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
 9. Take this moment to change the configuration as you need
 10. Regenerate the server files with this command:
 ##### Linux & MacOS
@@ -68,7 +68,7 @@ eula=true
 7. Run the `minecraft_server.jar` file again
 8. Wait for it to generate its files and stop the server using `Ctrl + C`
 9. Transfer the files that do not change during the game to `<serverNetworkFolder>/config/servers/<serverID>` <ins>*OR*</ins> use [templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
-10. Specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
+10. Specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [`keepFiles`](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
 11. Take this moment to change the configuration as you need
 12. Regenerate the server files with this command:
 ##### Linux & MacOS
