@@ -18,4 +18,4 @@
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
 &emsp; &emsp;
-[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
+[**Next Step >**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-server)
