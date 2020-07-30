@@ -1,11 +1,42 @@
-## How to use variables in configuration files
+The configuration files of servers and templates use the [Liquid template engine](https://shopify.github.io/liquid/) to add the dynamic values in. There are 3 types of variables you can access:
 
-The configuration files use the [Liquid template engine](https://shopify.github.io/liquid/) to add the variables in. You can use its syntax in any configuration file you need to have dynamic values. There are 3 types of variables you can access:
+| Name              |                                       Description |
+| :---------------- | ------------------------------------------------: |
+| Server variables  |                             Server only variables |
+| Servers variables |             Object of all the servers in an Array |
+| Global variables  | Variables accessible to all servers and templates |
 
-| Name              | Variable object location              |                                       Description |
-| :---------------- | ------------------------------------- | ------------------------------------------------: |
-| Server variables  | server.variables.variableName         |                             Server only variables |
-| Servers variables | servers[index].variables.variableName |                      Variables of all the servers |
-| Global variables  | global.variables.variableName         | Variables accessible to all servers and templates |
+Here are the variables available:
+```js
+{
+    global: {
+        <customGlobalVariable>: <value>
+    },
+    servers: [{
+        id: <serverID>,
+        name: <serverName>,
+        type: <serverType>,
+        version: <serverVersion>,
+        extends: [],
+        keepFiles: [],
+        variables: {
+            <customServerVariable>: <value>
+        }
+    }],
+    server: {
+        id: <serverID>,
+        name: <serverName>,
+        type: <serverType>,
+        version: <serverVersion>,
+        extends: [],
+        keepFiles: [],
+        variables: {
+            <customServerVariable>: <value>
+        }
+    }
+}
+```
 
-Examples can be found in the [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
+For more information on how to setup custom variables, see [Options | variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
+
+Examples of the usage of the Liquid template engine can be found in the [Example Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Example-Server)
