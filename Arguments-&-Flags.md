@@ -11,5 +11,7 @@
 | :------------ | ----------------------------------------------------------------------------------- | -------: |
 | --verbose, -v | Print out what the the `config-controller` or `config-controller.exe` file is doing |       ✅ |
 | --install, -i | Install required `.jar` file(s)                                                     |       ✅ |
+| --debug, -d   | Debug mode to debug errors                                                          |       ✅ |
+
 
 
