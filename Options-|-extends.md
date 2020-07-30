@@ -1,4 +1,4 @@
-> You can use this add inheritance to your server network. [Templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template) or/and [servers](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) can extend other templates.
+> You can use this add inheritance to your server network. [Templates](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template) and [servers](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) can extend other templates.
 
 
 1. Go to the `config.json` file of your server/template *(if you have not setup any server or any template, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))*
