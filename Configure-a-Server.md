@@ -1,4 +1,4 @@
-1. Go to the `<serverNetworkFolder>/config/<servers>` folder
+1. Go to the `<serverNetworkFolder>/config/servers` folder
 2. Create a folder which name is the ID of the server you want to create. It <ins>**must not**</ins> contain <ins>*capital letters*</ins>, <ins>*special characters*</ins> or <ins>*white spaces*</ins>
 4. Create a file named `config.json` in that folder
 5. Put the following snippet in the file you just created, but replace:
