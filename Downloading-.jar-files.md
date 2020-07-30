@@ -1,3 +1,5 @@
+> Each you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all files in <serverNetworkFolder>/servers except the server `.jar` files (which you are downloading in this step) will be deleted. Make sure there is nothing important in <serverNetworkFolder>/servers. If you have already configured files, we suggest doing a backup first.
+
 ## Linux & MacOS
 
 1. Go into your server forder where you put the `config-controller` file
