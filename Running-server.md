@@ -87,4 +87,4 @@ config-controller.exe -p . -v
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
 <br />
 
-[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-server)
