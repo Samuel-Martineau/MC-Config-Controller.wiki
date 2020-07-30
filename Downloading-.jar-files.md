@@ -5,7 +5,7 @@
 ```bash
 ./config-controller -p . -v -i
 ```
-3. This should install all the required `.jar` files and cache it/them to not download it/them again. You can now run the server!
+3. This should install all the server files and cache it/them to not download it/them again.
 
 ## Windows
 1. Go into your server forder where you put the `config-controller.exe` file
@@ -13,7 +13,7 @@
 ```powershell
 config-controller.exe -p . -v -i
 ```
-3. This should install all the required `.jar` files and cache it/them to not download it/them again. You can now run the server!
+3. This should install all the server files and cache it/them to not download it/them again.
 
 [**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
 &emsp; &emsp;
