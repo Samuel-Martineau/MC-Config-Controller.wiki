@@ -8,7 +8,7 @@
 5. [Running Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
 
 ### Advanced
-- [Arguments & Flags](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments)
+- [Arguments & Flags](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Arguments-&-Flags)
 - [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template)
 - **Options**
     - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
