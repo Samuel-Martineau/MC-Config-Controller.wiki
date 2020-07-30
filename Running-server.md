@@ -50,7 +50,7 @@ java -Xmx1024M -Xms1024M -jar forge-installer.jar nogui --installServer
 ```
 4. Wait for it to generate its files and run the `minecraft_server.jar` file with this command (Note that you need to have java installed and the file might be named differently):
 ```bash
-java -Xmx1024M -Xms1024M -jar minecraft_server.jar nogui --installServer
+java -Xmx1024M -Xms1024M -jar minecraft_server.jar nogui
 ```
 5. This should generate a few files and you will see something like this in the console:
 ```
