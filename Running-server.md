@@ -61,11 +61,11 @@ eula=true
 11. You can now regenerate the server files with this command:
 ##### Linux & MacOS
 ```bash
-./config-controller -p . -v -i
+./config-controller -p . -v
 ```
 ##### Windows
 ```powershell
-config-controller.exe -p . -v -i
+config-controller.exe -p . -v
 ```
 
 
