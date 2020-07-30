@@ -33,7 +33,7 @@ eula=true
     - `mods/sponge-#.##.#-####-#.#.#-######.jar` : To the Forge server with the server network
 3. Run the `forge-installer.jar` file with this command (Note that you need to have java installed):
 ```bash
-java -Xmx1024M -Xms1024M -jar forge-installer.jar nogui
+java -Xmx1024M -Xms1024M -jar forge-installer.jar nogui --installServer
 ```
 7. You can now transfer the files that do not change during the game to `serverNetworkFolder/config/servers/serverID`
 8. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
