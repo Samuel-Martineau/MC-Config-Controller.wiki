@@ -15,4 +15,5 @@ It should look something like this:
 
 ### More details
 As servers can extend templates and templates can extend other templates, a tree of `extends` is created. The below GIF shows how the tree is flatten.
+
 ![ExtendsTreeFlattener.gif](https://raw.githubusercontent.com/Samuel-Martineau/MC-Config-Controller/master/images/ExtendsTreeFlattener.gif)
