@@ -58,7 +58,16 @@ eula=true
 8. Wait for it to generate its files and stop the server using `Ctrl + C`
 9. You can now transfer the files that do not change during the game to `serverNetworkFolder/config/servers/serverID`
 10. You can specify the rest of the files/folders (like the `world` folder or a configuration file that can be modified in game) in the [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles) option
-11. You can now 
+11. You can now regenerate the server files with this command:
+##### Linux & MacOS
+```bash
+./config-controller -p . -v -i
+```
+##### Windows
+```powershell
+config-controller.exe -p . -v -i
+```
+
 
 <br />
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
