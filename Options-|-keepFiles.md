@@ -5,7 +5,7 @@
 3. You can now list the paths of the files you want keep for that server/template only in a Array format
 
 It should look something like this:
-```
+```json
 {
   ...
   "keepFiles": ["/path/to/file"]
