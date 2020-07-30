@@ -6,7 +6,7 @@
 3. You can now extend the servers/templates needed using the servers'/templates' names in an Array format
 
 It should look something like this:
-```
+```json
 {
   ...
   "extends": ["Server Name"]
