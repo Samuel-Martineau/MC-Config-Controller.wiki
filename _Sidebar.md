@@ -4,7 +4,7 @@
 1. [Installation](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Installation)
 2. [Create a Server Network Structure](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Create-a-Server-Network-Structure)
 3. [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server)
-4. [Downloading .jar files](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
+4. [Downloading server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-server)
 5. [Running Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Running-server)
 
 ### Advanced
