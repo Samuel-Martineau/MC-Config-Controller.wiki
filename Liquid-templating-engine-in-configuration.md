@@ -1,10 +1,10 @@
 The configuration files of servers and templates use the [Liquid template engine](https://shopify.github.io/liquid/) to add the dynamic values in. There are 3 types of variables you can access:
 
-| Name              |                                       Description |
-| :---------------- | ------------------------------------------------: |
-| Server variables  |                             Server only variables |
-| Servers variables |             Object of all the servers in an Array |
-| Global variables  | Variables accessible to all servers and templates |
+| Name              | How to access variables               |                                       Description |
+| :---------------- | ------------------------------------- | ------------------------------------------------: |
+| Server variables  | server.variables.variableName         |                             Server only variables |
+| Servers variables | servers[index].variables.variableName |             Object of all the servers in an Array |
+| Global variables  | global.variableName                   | Variables accessible to all servers and templates |
 
 Here are the variables available:
 ```js
