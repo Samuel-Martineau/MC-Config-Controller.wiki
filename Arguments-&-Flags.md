@@ -1,4 +1,4 @@
-> These are the `config-controller` or `config-controller.exe` file arguments & flags
+> These are the `config-controller` or `config-controller.exe` file arguments and flags
 
 ## Arguments
 
