@@ -17,7 +17,8 @@
   - [variables](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-variables)
   - [extends](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-extends)
   - [keepFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-keepFiles)
-  - [test/file.md](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/test/file.md)
+  - [removeFiles](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-removeFiles)
+  - [Others](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Options-%7C-Others)
 - **Schemas**
   - [Server](https://github.com/Samuel-Martineau/MC-Config-Controller/blob/master/schemas/server.json) <small>[[Raw](https://raw.githubusercontent.com/Samuel-Martineau/MC-Config-Controller/master/schemas/server.json)]</small>
   - [Template](https://github.com/Samuel-Martineau/MC-Config-Controller/blob/master/schemas/template.json) <small>[[Raw](https://raw.githubusercontent.com/Samuel-Martineau/MC-Config-Controller/master/schemas/template.json)]</small>
