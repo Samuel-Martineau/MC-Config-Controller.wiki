@@ -1,4 +1,4 @@
-> Each you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all the files/folders in `<serverNetworkFolder>/servers` except the required server `.jar` files will be deleted. Make sure there is nothing important in `<serverNetworkFolder>/servers`. If you have already configured files, we suggest doing a backup first.
+> Each time you run the `config-controller` or `config-controller.exe` file to generate/regenerate the configuration for your server, all the files/folders in `<serverNetworkFolder>/servers` except the required server `.jar` files will be deleted. Make sure there is nothing important in `<serverNetworkFolder>/servers`. If you have already configured files, we suggest doing a backup first.
 
 ## Paper & Waterfall
 
@@ -87,4 +87,4 @@ config-controller.exe -p . -v
 <div align="middle"><h1>🎉🥳🎉 You're now done! 🎉🥳🎉</h1></div>
 <br />
 
-[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-.jar-files)
+[**< Previous Step**](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Downloading-server)
