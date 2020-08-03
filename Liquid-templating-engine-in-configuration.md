@@ -3,7 +3,7 @@ The configuration files of servers and templates use the [Liquid template engine
 | Name               | How to access properties      |                                        Description |
 | :----------------- | ----------------------------- | -------------------------------------------------: |
 | Server properties  | `server.propertyName`         |                             Server only properties |
-| Servers properties | `servers[index].propertyName` |              Object of all the servers in an Array |
+| Servers properties | `servers[index].propertyName` |              Object of all the servers in an array |
 | Global properties  | `global.propertyName`         | Properties accessible to all servers and templates |
 
 Here are the properties available:
