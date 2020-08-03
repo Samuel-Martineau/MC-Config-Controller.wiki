@@ -3,9 +3,9 @@
 ## Linux & MacOS
 
 1. Go into your server forder where you put the `config-controller` file
-2. Run the `config-controller` file with `--path` or `-p` argument set to `.` and the `--verbose` or `-v` flag to enable verbose mode in *terminal*. This should look something like this:
+2. Run the `config-controller` file with the `--verbose` or `-v` flag to enable verbose mode in *terminal*. This should look something like this:
 ```bash
-./config-controller -p . -v
+./config-controller -v
 ```
 3. This should generate a folder structure like this:
 ```
@@ -21,9 +21,9 @@
 
 ## Windows
 1. Go into your server forder where you put the `config-controller.exe` file
-2. Run the `config-controller.exe` file with `--path` or `-p` argument set to `.` and the `--verbose` or `-v` flag to enable verbose mode in *powershell*. This should look something like this:
+2. Run the `config-controller.exe` file with the `--verbose` or `-v` flag to enable verbose mode in *powershell*. This should look something like this:
 ```powershell
-config-controller.exe -p . -v
+config-controller.exe -v
 ```
 3. This should generate a folder structure like this:
 ```
