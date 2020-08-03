@@ -12,6 +12,7 @@
   "version": "VERSION",
   "extends": [],
   "keepFiles": [],
+  "removeFiles": [],
   "variables": {}
 }
 ```
