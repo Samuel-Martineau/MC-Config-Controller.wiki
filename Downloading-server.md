@@ -3,17 +3,17 @@
 ## Linux & MacOS
 
 1. Go into your server forder where you put the `config-controller` file
-2. Run the `config-controller` file with `--path` or `-p` argument set to `.`, the `--verbose` or `-v` flag to enable verbose mode and the `install` or `-i` flag to install the actual servers in a *terminal*. This should look something like this:
+2. Run the `config-controller` file with the `--verbose` or `-v` flag to enable verbose mode and the `install` or `-i` flag to install the actual servers in a *terminal*. This should look something like this:
 ```bash
-./config-controller -p . -v -i
+./config-controller -v -i
 ```
 3. This should install all the server files and cache it/them to not download it/them again.
 
 ## Windows
 1. Go into your server forder where you put the `config-controller.exe` file
-2. Run the `config-controller.exe` file with `--path` or `-p` argument set to `.`, the `--verbose` or `-v` flag to enable verbose mode and the `install` or `-i` flag to install the actual servers in the *powershell*. This should look something like this:
+2. Run the `config-controller.exe` file with the `--verbose` or `-v` flag to enable verbose mode and the `install` or `-i` flag to install the actual servers in the *powershell*. This should look something like this:
 ```powershell
-config-controller.exe -p . -v -i
+config-controller.exe -v -i
 ```
 3. This should install all the server files and cache it/them to not download it/them again.
 
