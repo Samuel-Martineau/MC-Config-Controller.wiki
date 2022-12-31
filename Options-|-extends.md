@@ -2,11 +2,7 @@
 
 1. Go to the `config.json` file of your server/template _(if you have not setup any server or any template, see [Configure a Server](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Server) or [Configure a Template](https://github.com/Samuel-Martineau/MC-Config-Controller/wiki/Configure-a-Template))_
 2. Add the `extends` field
-<<<<<<< HEAD
 3. You can now extend the servers/templates needed using the servers'/templates' names in an array format
-=======
-3. You can now extend the templates needed using the templates' names in an Array format
->>>>>>> a8e053c94528ee644d920309e0256f28366bda39
 
 It should look something like this:
 
