@@ -12,8 +12,6 @@ It should look something like this:
   "extends": ["Server Name"]
 }
 ```
-<<<<<<< HEAD
-=======
 
 ### More details
 As servers can extend templates and templates can extend other templates, a tree of `extends` is created. The below GIF shows how the tree is flatten:
@@ -24,4 +22,3 @@ This is the order in which the `config-controller` or `config-controller.exe` fi
 - The elements that are more to the right in the `extends` option are prioritized over the elements on the left
 - The parent elements are prioritized over child elements
 - This means that the last element (which is the server configuration itself) will override the value of the elements that came before (which are templates)
->>>>>>> a8e053c94528ee644d920309e0256f28366bda39
